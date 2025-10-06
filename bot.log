@@ -1,0 +1,139 @@
+2025-10-06 15:59:09,042 | INFO | [START] user=2098073637 (@ddalinnn)
+2025-10-06 15:59:17,704 | INFO | [MSG] user=2098073637 (@ddalinnn) text='ПРИВЕТ. сколько будет два плюс два'
+2025-10-06 15:59:19,741 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 15:59:19,753 | INFO | [OK] user=2098073637 response='Привет! Два плюс два будет четыре....'
+2025-10-06 15:59:40,050 | ERROR | Infinity polling: polling exited
+2025-10-06 15:59:40,051 | ERROR | Break infinity polling
+2025-10-06 16:09:16,411 | INFO | [START] user=2098073637 (@ddalinnn)
+2025-10-06 16:09:38,066 | INFO | [MSG] user=2098073637 (@ddalinnn) text='привет. что такое 礼物'
+2025-10-06 16:09:42,788 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:09:42,799 | INFO | [OK] user=2098073637 response='1️⃣ 礼物 (lǐwù)
+2️⃣ Перевод: подарок. 礼 (lǐ) означает «вежливость» или «приветстви...'
+2025-10-06 16:10:45,524 | INFO | [MSG] user=2098073637 (@ddalinnn) text='а как по китайски будет смотреть мультики'
+2025-10-06 16:10:49,136 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:10:49,138 | INFO | [OK] user=2098073637 response='1️⃣ 看动画片 (kàn dònghuà piān)
+2️⃣ Перевод: смотреть мультики. Здесь 看 (kàn) — смот...'
+2025-10-06 16:12:08,268 | INFO | [MSG] user=2098073637 (@ddalinnn) text='а как мне запомнить это словосочетание'
+2025-10-06 16:12:12,956 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:12:12,958 | INFO | [OK] user=2098073637 response='Запоминаем так:
+
+1️⃣ 妈 (mā) — мама. Представь свою маму с обозначением счастья и...'
+2025-10-06 16:12:52,529 | INFO | [MSG] user=2098073637 (@ddalinnn) text='а как мне запомнить это словосочетание 看动画片'
+2025-10-06 16:12:56,368 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:12:56,369 | INFO | [OK] user=2098073637 response='1️⃣ 看动画片 (kàn dònghuà piàn)
+2️⃣ Перевод: смотреть мультфильмы. 
+   - 看 (kàn) — с...'
+2025-10-06 16:13:55,521 | INFO | [MSG] user=2098073637 (@ddalinnn) text='в чем разница между bu и mei'
+2025-10-06 16:13:59,251 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:13:59,255 | INFO | [OK] user=2098073637 response='1️⃣ 不 (bù) и 没 (méi)
+2️⃣ Перевод: 
+- 不 (bù) — "не", используется для отрицания в...'
+2025-10-06 16:15:28,178 | INFO | [MSG] user=2098073637 (@ddalinnn) text='объясни почему hen не всегда значит "очень"'
+2025-10-06 16:15:32,340 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:15:32,341 | INFO | [OK] user=2098073637 response='1️⃣ 很 (hěn)
+2️⃣ Перевод: очень, но также может использоваться как связка. В боль...'
+2025-10-06 16:17:31,486 | INFO | [MSG] user=2098073637 (@ddalinnn) text='как мне запомнить разницу в произношении 买 и 卖'
+2025-10-06 16:17:37,869 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:17:37,871 | INFO | [OK] user=2098073637 response='1️⃣ 买 (mǎi) — покупать
+2️⃣ 卖 (mài) — продавать
+
+💡 Запоминание:
+- Для 买 (mǎi) пре...'
+2025-10-06 16:31:06,851 | ERROR | Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+2025-10-06 16:31:07,228 | ERROR | Exception traceback:
+Traceback (most recent call last):
+  File "D:\Anaconda\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\urllib3\connection.py", line 507, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "D:\Anaconda\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Anaconda\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\urllib3\connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\Anaconda\Lib\site-packages\urllib3\connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\urllib3\connectionpool.py", line 538, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\Anaconda\Lib\site-packages\urllib3\connectionpool.py", line 369, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 1201, in polling
+    self.__non_threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 1327, in __non_threaded_polling
+    raise e
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 1299, in __non_threaded_polling
+    self.__retrieve_updates(timeout, long_polling_timeout, allowed_updates=allowed_updates)
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+
+2025-10-06 16:36:39,019 | INFO | [MSG] user=2098073637 (@ddalinnn) text='как спросить как дела'
+2025-10-06 16:36:44,219 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 16:36:44,220 | INFO | [OK] user=2098073637 response='1️⃣ 你好吗？(nǐ hǎo ma?)
+2️⃣ Перевод: Как дела? (дословно: Ты хороший?)
+3️⃣ Пример: ...'
+2025-10-06 16:38:04,605 | ERROR | Infinity polling: polling exited
+2025-10-06 16:38:04,606 | ERROR | Break infinity polling
+2025-10-06 17:16:18,963 | INFO | [MSG] user=2098073637 (@ddalinnn) text='как мне запомнить разницу в произношении 买 и 卖'
+2025-10-06 17:16:24,683 | INFO | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-06 17:16:24,685 | INFO | [OK] user=2098073637 response='Давай разберём эти два иероглифа.
+
+1️⃣ 买 (mǎi) — покупать, 3 тон (падающе-восход...'
+2025-10-06 17:16:45,427 | ERROR | Infinity polling: polling exited
+2025-10-06 17:16:45,428 | ERROR | Break infinity polling
